@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Favourite Fruits</title>
+    <link rel="icon" type="image/x-icon" href="https://static.vecteezy.com/system/resources/previews/005/862/480/non_2x/of-a-pear-fruit-free-vector.jpg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <!-- Load Kulim Park from Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Kulim+Park:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+
+	.top-banner {
+	padding-top: 20px;
+	padding-bottom: 30px;
+	border-top: 3px solid;
+	border-bottom: 3px solid;
+	margin-bottom: 40px;
+	width: 100%;
+	}
+
+	.title-link {
+	font-size: 50px;
+	font-weight: 600;
+	text-decoration: none;
+	color: #555;
+	}
+
+	.title-link:hover {
+	color: #F7A072;
+	}
+
+	.nav-row {
+	margin-top: 15px;
+	padding-top: 15px;
+	border-top: 3px solid;
+	padding-bottom: 15px;
+	border-right: 2px solid;
+	}
+
+	.nav-link {
+	margin: 0 25px;
+	font-size: 30px;
+	text-decoration: none;
+	padding: 0 15px;
+	border-right:2px solid;
+	color: #555;
+	}
+
+	.nav-link:hover {
+	color: #83BF00;
+	}
+
+	.home-link:hover {
+	color: #F7A072;
+	}
+
+	.nav-link:last-child {
+	border-right: none;
+	}
+
+	.tomato-link:hover {
+	color: #FF7A7A;
+	}
+
+	.fruit {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	}
+
+	.fruit-img {
+	width: 500px;
+	margin-top: 20px;
+	border-radius: 10px;
+	}
+
+	.button-row {
+	width: 100%;
+	display: grid;
+	grid-template-columns: repeat(8, 1fr);
+	justify-items: center;
+	margin-top: 100px;
+	}
+ 
+	.pearbtn {
+	background-color: #83BF00;
+	color:white;
+	font-size: 50px;
+	padding: 25px;
+	border: none;
+	border-radius: 10px;
+	cursor: pointer;
+	grid-column: 3; /* 37.5% */
+	}
+
+	.pearbtn:hover {
+	color: #CEE0A5;
+	}
+
+	.tomatobtn {
+	background-color: #FF4F4F;
+	color: white;
+	font-size: 50px;
+	padding: 25px;
+	border: none;
+	border-radius: 10px;
+	cursor: pointer;
+	grid-column: 7; /* 87.5% */
+	}
+
+	.tomatobtn:hover {
+	color: #FFB5B5;
+	}
+
+        body {
+            font-family: 'Kulim Park', sans-serif;
+            margin: 20px;
+
+        }
+        h1 {
+            font-weight: 600;
+        }
+        p {
+            font-weight: 300;
+        }
+	
+    </style>
+</head>
+<body style="background-color:#eaffda;">
+    <div class="top-banner">
+	<a href="index.html" class="title-link">Favourite Fruits</a>
+
+	<div class="nav-row">
+	    <a href="index.html" class="nav-link home-link">Home</a>
+	    <a href="Pear.html" class="nav-link">Pear</a>
+	    <a href="tomato.html" class="nav-link tomato-link">Tomato</a>
+	</div>
+
+    <h1 style="text-align:center;font-size:400%">My Two Favourite Fruits of All Time</h1>
+
+    <p style="text-align:center;font-size:300%">From the bottom two choices, pick one to learn more about!!</p>
+
+<div style="height: 100px;"></div>
+
+<div class="button-row">
+    <div class="fruit" style="grid-column: 3;">
+        <a href="Pear.html" button class="pearbtn";>Pears</button></a>
+	<img src= "https://www.onlyfoods.net/wp-content/uploads/2020/08/Green-Anjou.jpg" class="fruit-img">
+    </div>
+
+    <div class="fruit" style="grid-column: 7;">
+	    <a href="tomato.html" button class="tomatobtn";>Tomatoes</button></a>
+	    <img src="https://www.well-beingsecrets.com/wp-content/uploads/Tomatoes-and-Energy.jpg" class="fruit-img">
+    </div>
+
+</div>
+
+<br>
+<br>
+<br>
+<br>
+
+</body>
+</html>
